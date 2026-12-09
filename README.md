@@ -23,6 +23,8 @@ The National Urban Mobility and Commuter Wellbeing Survey (NUMCWS) is a simulate
 The model recommended for deployment is the Elastic Net Logistic Regression model. It shares the top AUC with the Spark Elastic Net, comes within 0.01 of the best F1, is the fastest model to fit, and has high interpretability. For a government policy team, having a model whose coefficients can be explained in one sentence to a non-technical minister matters as much as raw accuracy. 
 
 ## Key Findings
+<img width="710" height="255" alt="SHAP_summary_plot" src="https://github.com/user-attachments/assets/8b93e102-3024-45a0-97bf-07a1326994b5" />
+
 A person’s monthly income and preference for private cars were confirmed to be the two strongest drivers in the SHAP
 analysis, with the number of transfers third. Choosing to walk reduced transport poverty risks while commuting
 by private cars or motorcycle taxis increased the risk. This suggests interventions could target mode switching
